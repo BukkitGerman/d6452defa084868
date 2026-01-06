@@ -1,4 +1,4 @@
-# ```SQL Aufgaben
+# SQL Aufgaben
 
 ## Aufgabe 1: INNER JOIN
 Frage: Liste alle Mitarbeiter (Vorname, Nachname) und den Namen ihrer Abteilung auf.
